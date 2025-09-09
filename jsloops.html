@@ -1,0 +1,55 @@
+<html>
+	<head>
+		<title>loops</title>
+	</head>
+	<body>
+		<script>
+		/*1,bank amount*/
+			var total = 10000
+			let x = prompt("Enter number 1-4:");
+			x = Number(x);
+			switch(x){
+			case 1:
+				let amt = prompt("Enter amount:")
+				amt = Number(amt)
+				total=total+amt
+				document.write("Deposit: "+total+"<br>")
+				break;
+			case 2:
+				let amount = prompt("Enter amount ")
+				amount = Number(amount)
+				total=total-amount
+				document.write("Withdrawal: "+total+"<br>")
+				break;
+			case 3:
+				document.write("Balance: "+total+"<br>")
+				break;
+			default :
+				document.write("Thank you"+"<br>")
+				break;
+			
+			}
+		/*2,Factorial*/
+			var fact=1
+		    let a = prompt("Enter a number:");
+			a = Number(a);
+			for (i=1;i<=a;i++){
+				fact=fact*i
+			
+			}
+			document.write("Factorial is: "+fact+"<br>")
+			
+		/*3,divisible by 7*/
+			let n = prompt("Enter a number:");
+			n = Number(n);
+			for(i=7;i<=n;i++){
+				if(i%7==0){
+					document.write(i+"<br>")
+				}
+			}
+			
+		
+		</script>
+
+	</body>
+</html>
